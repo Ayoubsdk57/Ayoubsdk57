@@ -8,7 +8,7 @@ J'aime lancer des projets data et les mener de bout en bout, de la donnée brute
 ## Projets
 
 - **Prédiction de la performance énergétique des logements (DPE)** *(en cours)* : modèle de Machine Learning entraîné sur les données publiques de l'ADEME, avec explication des prédictions (SHAP).
-- **Carbonne** *(en cours)* : plateforme web de comptabilité carbone pour PME du BTP (Python, Django, PostgreSQL). Code privé, démonstration sur demande.
+- **[Carbonne](https://github.com/Ayoubsdk57/carbonne-presentation)** *(en cours)* : plateforme web de comptabilité carbone pour PME du BTP (Python, Django, PostgreSQL). Code privé, présentation et captures dans le lien, démonstration sur demande.
 
 ## Expérience
 
