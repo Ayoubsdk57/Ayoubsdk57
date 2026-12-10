@@ -20,4 +20,4 @@ Python (pandas, NumPy, scikit-learn) · SQL · Excel · Power BI · Django · AP
 
 ## Contact
 
-ayoub.saddiki.pro@gmail.com
+saddiki.ayoub.pro@gmail.com
